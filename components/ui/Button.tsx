@@ -1,0 +1,1 @@
+import React from "react"; export function Button({children,className="",...props}:React.PropsWithChildren<React.ButtonHTMLAttributes<HTMLButtonElement>>){return <button className={`btn btn-primary ${className}`} {...props}>{children}</button>}
